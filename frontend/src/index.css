@@ -309,3 +309,20 @@ select, input { color: var(--ink); }
   .document-actions { gap: 5px; }
   .document-actions button { font-size: 9px; }
 }
+
+/* Final contrast and compact dashboard adjustments */
+.welcome-panel h1,
+.welcome-panel .section-kicker,
+.welcome-panel p { color: #fff !important; }
+.welcome-panel p { color: #e4f4ec !important; }
+.message.user .message-content,
+.message.user .message-content p,
+.message.user .message-content li,
+.message.user .message-content strong,
+.message.user .message-content em { color: #fff !important; }
+.message.user .message-content { background: #07543a !important; }
+.metrics-grid { grid-template-columns: minmax(0, 1fr); }
+.metric-card { min-height: 125px; }
+@media (min-width: 761px) {
+  .metrics-grid { grid-template-columns: minmax(260px, 360px); }
+}
