@@ -5,7 +5,6 @@ import {
   Files,
   Scale,
   FileText,
-  BarChart3,
   Brain,
   ShieldCheck,
 } from "lucide-react";
@@ -17,7 +16,6 @@ const menuItems = [
   { name: "Documents", path: "/documents", icon: Files },
   { name: "Compare Policies", path: "/comparison", icon: Scale },
   { name: "Summaries", path: "/summary", icon: FileText },
-  { name: "Evaluation", path: "/evaluation", icon: BarChart3 },
 ];
 
 type SidebarProps = {
