@@ -47,10 +47,7 @@ export default function Dashboard() {
   }, []);
 
   const metrics = [
-    { label: "Documents", value: stats?.documents ?? "—", icon: Files, tone: "green", note: "In your library" },
-    { label: "Indexed chunks", value: stats?.chunks ?? "—", icon: FileText, tone: "blue", note: "Available for retrieval" },
-    { label: "Questions", value: stats?.queries ?? "—", icon: MessageSquare, tone: "purple", note: "Questions processed" },
-    { label: "Accuracy", value: stats ? `${stats.accuracy}%` : "—", icon: BarChart3, tone: "amber", note: "Reported system metric" },
+    { label: "Documents", value: stats?.documents ?? "—", icon: Files, tone: "green", note: "In your policy library" },
   ];
 
   const actions = [
