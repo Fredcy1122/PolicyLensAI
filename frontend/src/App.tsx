@@ -11,7 +11,6 @@ import Assistant from "./pages/Assistant";
 import Documents from "./pages/Documents";
 import Comparison from "./pages/Comparison";
 import Summary from "./pages/Summary";
-import Evaluation from "./pages/Evaluation";
 import DocumentAnalysis
 from "./pages/DocumentAnalysis";
 
@@ -61,10 +60,6 @@ function App() {
             element={<Summary />}
           />
 
-          <Route
-            path="/evaluation"
-            element={<Evaluation />}
-          />
         </Route>
       </Routes>
     </BrowserRouter>
